@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Perpustakaan Digital - Hubungi Kami</title>
+<style>
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Times New Roman', Times, serif; }
+    body { background: #1a0b0b; color: white; }
+    .text-gradient { background: linear-gradient(45deg, #ff3300, #ff9900); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+    
+    /* HEADER NAVIGATION */
+    header {
+        width: 100%; display: flex; justify-content: space-between; align-items: center;
+        padding: 20px 8%; background: rgba(26, 11, 11, 0.9); position: fixed; top: 0; z-index: 1000;
+        box-shadow: 0 0 20px rgba(255, 51, 0, 0.3);
+    }
+    .logo { font-size: 30px; font-weight: bold; }
+    nav a { color: white; text-decoration: none; margin-left: 25px; transition: 0.3s; font-weight: bold; text-transform: uppercase; font-size: 14px; }
+    nav a:hover { color: #ff6600; }
+    
+    /* LAYOUT UTAMA */
+    .contact-container { padding: 140px 8% 60px; display: flex; flex-wrap: wrap; gap: 50px; justify-content: center; }
+    .contact-info { flex: 1; min-width: 300px; max-width: 450px; }
+    .social-box { background: #2a1111; padding: 25px; border-radius: 20px; box-shadow: 0 0 15px rgba(255,51,0,0.1); margin-top: 20px; }
+    
+    /* BOX FORM BORANG */
+    .contact-form-box { flex: 1.5; min-width: 320px; background: #2a1111; padding: 40px; border-radius: 25px; box-shadow: 0 0 20px rgba(255,51,0,0.1); }
+    .form-group { margin-bottom: 20px; }
+    .form-group label { display: block; margin-bottom: 8px; color: #ffcc00; font-weight: bold; }
+    .form-group input, .form-group textarea {
+        width: 100%; padding: 15px; background: #1a0b0b; border: 1px solid #ff3300; border-radius: 10px; color: white; font-size: 15px;
+    }
+    .form-group input:focus, .form-group textarea:focus {
+        outline: none;
+        border-color: #ff9900;
+        box-shadow: 0 0 10px rgba(255,153,0,0.4);
+    }
+    .btn-submit {
+        width: 100%; padding: 15px; background: linear-gradient(45deg, #ff3300, #ff9900);
+        border: none; border-radius: 10px; color: white; font-weight: bold; cursor: pointer; font-size: 16px; transition: 0.3s;
+    }
+    .btn-submit:hover {
+        transform: scale(1.02);
+        box-shadow: 0 0 15px rgba(255,51,0,0.4);
+    }
+    
+    /* FOOTER */
+    footer { background: #110505; text-align: center; padding: 30px; border-top: 2px solid #ff3300; margin-top: 40px; }
+</style>
+</head>
+<body>
+
+<header>
+    <div class="logo text-gradient">📖 Pustaka Atma Jaya</div>
+    <nav>
+        <a href="index.html">Beranda</a>
+        <a href="artikel.html">Artikel</a>
+        <a href="profil.html">Profil</a>
+        <a href="galeri.html">Galeri</a>
+        <a href="kontak.html">Kontak</a>
+    </nav>
+</header>
+
+<div class="contact-container">
+    <div class="contact-info">
+        <h2 class="text-gradient">Layanan Pengunjung</h2>
+        <p>Silakan tinggalkan pesan melalui formulir apabila Anda membutuhkan bantuan referensi arsip digital atau ingin mendiskusikan sistem informasi ini.</p>
+        
+        <div class="social-box">
+            <h4 style="color: #ffcc00; margin-bottom: 10px;">Informasi Kontak:</h4>
+            <div>📧 <strong>Sistem Email:</strong> orlando@studentmail.com</div>
+            <div style="margin-top: 10px;">💬 <strong>WhatsApp Pengelola:</strong> 087779591713</div>
+            <div style="margin-top: 10px;">🌐 <strong>Media Sosial:</strong> @pustaka.atmajaya</div>
+        </div>
+    </div>
+
+    <div class="contact-form-box">
+        <h3 class="text-gradient" style="margin-bottom: 25px;">Formulir Kontak</h3>
+        
+        <form action="#" method="POST" onsubmit="alert('Form berhasil simulasi dikirim!'); return false;">
+            
+            <div class="form-group">
+                <label>Nama Lengkap</label>
+                <input type="text" name="nama" placeholder="Nama Anda" required>
+            </div>
+            
+            <div class="form-group">
+                <label>Alamat Email</label>
+                <input type="email" name="email" placeholder="emailanda@domain.com" required>
+            </div>
+            
+            <div class="form-group">
+                <label>Subjek Pesan</label>
+                <input type="text" name="subjek" placeholder="Topik atau Judul Pesan" required>
+            </div>
+            
+            <div class="form-group">
+                <label>Pesan</label>
+                <textarea name="pesan" placeholder="Tulis masukan atau pesan sistem di sini..." style="height:120px; resize:none;" required></textarea>
+            </div>
+            
+            <button type="submit" class="btn-submit">Kirim Sekarang</button>
+        </form>
+    </div>
+</div>
+
+<footer>
+    <p>© 2026 Perpustakaan Digital Modern</p>
+    <p style="margin-top:10px; color: #ff9900;">
+        Muhammad Orlando Rizal | 24130002 | Teknik Informatika
+    </p>
+</footer>
+
+</body>
+</html>

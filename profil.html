@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pustaka Atma Jaya - Profil Perpustakaan Digital</title>
+<style>
+    /* RESET BASE */
+    * { 
+        margin: 0; padding: 0; box-sizing: border-box; 
+        font-family: 'Times New Roman', Times, serif; 
+    }
+    
+    /* BODY BACKGROUND CYBERPUNK */
+    body { 
+        background: #060202; 
+        color: #e0e0e0; 
+        overflow-x: hidden;
+    }
+
+    /* GRADASI WARNA LOGO (Disamakan dengan index.html) */
+    .text-gradient { 
+        background: linear-gradient(45deg, #ff3300, #ff9900); 
+        -webkit-background-clip: text; 
+        -webkit-text-fill-color: transparent; 
+    }
+    
+    /* HEADER NAVIGATION */
+    header {
+        width: 100%; display: flex; justify-content: space-between; align-items: center;
+        padding: 20px 8%; background: rgba(6, 2, 2, 0.85); backdrop-filter: blur(15px);
+        position: fixed; top: 0; z-index: 1000; border-bottom: 2px solid #ff3300;
+        box-shadow: 0 0 25px rgba(255, 51, 0, 0.25);
+    }
+    .logo { font-size: 28px; font-weight: bold; letter-spacing: 2px; }
+    
+    /* Teks menu berwarna putih terang */
+    nav a { 
+        color: #ffffff; 
+        text-decoration: none; 
+        margin-left: 25px; 
+        font-weight: bold; 
+        text-transform: uppercase; 
+        font-size: 14px; 
+        transition: 0.3s; 
+    }
+    nav a:hover { color: #ff5500; text-shadow: 0 0 10px #ff5500; }
+    
+    /* CONTAINER UTAMA */
+    .profile-container { 
+        padding: 140px 8% 60px; 
+    }
+
+    /* NAVIGASI ATAS (TOMBOL KEMBALI & SELANJUTNYA) */
+    .top-navigation {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 30px;
+    }
+    .btn-nav {
+        display: inline-block; padding: 10px 20px;
+        background: linear-gradient(45deg, #ff0055, #ff5500); color: white;
+        text-decoration: none; border-radius: 20px; font-weight: bold; transition: 0.3s;
+        box-shadow: 0 0 15px rgba(255, 51, 0, 0.3);
+    }
+    .btn-nav:hover { transform: scale(1.05); box-shadow: 0 0 20px rgba(255,0,85,0.6); }
+
+    /* WRAPPER KONTEN PROFIL */
+    .profile-content {
+        display: flex; 
+        flex-wrap: wrap; 
+        gap: 50px; 
+        justify-content: center; 
+        align-items: flex-start;
+    }
+
+    /* ANIMASI MELAYANG (3D FLOATING EFFECT) */
+    @keyframes floatHologram {
+        0% { transform: translateY(0px); }
+        50% { transform: translateY(-12px); }
+        100% { transform: translateY(0px); }
+    }
+
+    /* KARTU LOGO PERPUSTAKAAN DENGAN BAYANGAN HOLOGRAM MENYALA */
+    .profile-card {
+        background: #120707; 
+        padding: 45px 35px; 
+        border-radius: 20px; 
+        text-align: center;
+        flex: 1; 
+        min-width: 300px; 
+        max-width: 380px; 
+        border: 2px solid #ff3300;
+        animation: floatHologram 5s ease-in-out infinite;
+        box-shadow: 0 10px 40px rgba(255, 51, 0, 0.3), inset 0 0 20px rgba(255, 0, 85, 0.2);
+    }
+    
+    /* TEMPAT FOTO PROFIL BULAT */
+    .avatar-wrapper {
+        position: relative;
+        width: 160px; height: 160px;
+        margin: 0 auto 30px;
+        display: flex; justify-content: center; align-items: center;
+    }
+    
+    /* Pengaturan gambar/foto agar pas dan berbentuk lingkaran */
+    .avatar-wrapper img { 
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        border-radius: 50%;
+        border: 3px solid #ff5500;
+        z-index: 2;
+        position: relative;
+        box-shadow: 0 0 15px rgba(255, 85, 0, 0.6);
+    }
+
+    /* Bayangan Proyeksi di belakang Foto */
+    .avatar-wrapper::before {
+        content: '';
+        position: absolute; top: 0; left: 0; width: 100%; height: 100%;
+        border-radius: 50%;
+        background: rgba(255, 0, 85, 0.35);
+        filter: blur(20px);
+        box-shadow: 0 0 35px #ff0055;
+        z-index: 1;
+    }
+    
+    .profile-card h3 { font-size: 26px; font-weight: bold; margin-bottom: 12px; letter-spacing: 1px; }
+    .profile-card p { color: #ffcc00; font-weight: bold; font-size: 14px; letter-spacing: 2px; text-transform: uppercase; }
+    
+    .profile-details { flex: 2; min-width: 320px; }
+    
+    .bio-section, .reason-section { 
+        background: #120707; 
+        padding: 40px; 
+        border-radius: 20px; 
+        margin-bottom: 35px; 
+        border: 1px solid rgba(255, 85, 0, 0.2); 
+        box-shadow: 0 15px 35px rgba(0, 0, 0, 0.6);
+        position: relative;
+        overflow: hidden;
+    }
+    
+    .bio-section::after, .reason-section::after {
+        content: ''; position: absolute; top: 0; left: 0; width: 100%; height: 3px;
+        background: linear-gradient(90deg, #ff0055, #ffcc00);
+    }
+
+    .bio-section h2, .reason-section h2 { 
+        margin-bottom: 25px; font-size: 26px; font-weight: bold; 
+        text-transform: uppercase; letter-spacing: 1px;
+    }
+    .bio-section p, .reason-section p { line-height: 1.9; color: #b8b8b8; font-size: 16px; margin-bottom: 20px; text-align: justify; }
+    
+    /* LIST GAYA FUTURISTIK */
+    ul { list-style: none; margin-top: 15px; }
+    ul li { 
+        position: relative; 
+        padding-left: 25px; 
+        margin-bottom: 12px; 
+        color: #b8b8b8; 
+        font-size: 16px; 
+        line-height: 1.6;
+    }
+    ul li::before {
+        content: '📚'; 
+        position: absolute; 
+        left: 0; 
+        top: 0;
+    }
+    
+    /* FOOTER */
+    footer { background: #030101; text-align: center; padding: 40px; border-top: 2px solid #ff3300; box-shadow: 0 -10px 30px rgba(255, 51, 0, 0.1); }
+</style>
+</head>
+<body>
+
+<header>
+    <div class="logo text-gradient">📚 Pustaka Atma Jaya</div>
+    <nav>
+        <a href="index.html">Beranda</a>
+        <a href="artikel.html">Artikel</a>
+        <a href="profil.html">Profil</a>
+        <a href="galeri.html">Galeri</a>
+        <a href="kontak.html">Kontak</a>
+    </nav>
+</header>
+
+<div class="profile-container">
+    <div class="top-navigation">
+        <a href="index.html" class="btn-nav">⬅ Kembali ke Beranda</a>
+        <a href="galeri.html" class="btn-nav">Halaman Selanjutnya ➡</a>
+    </div>
+    
+    <div class="profile-content">
+        <div class="profile-card">
+            <div class="avatar-wrapper">
+                <img src="https://smkdrsutomo-tmg.sch.id/wp-content/uploads/2025/02/Perpustakaan-Sekolah.jpg" alt="Foto Profil Muhammad Orlando Rizal">
+            </div>
+            <h3 class="text-gradient">Pustaka Atma Jaya</h3>
+            <p>Perpustakaan Digital</p>
+            <p style="color: #ff5500; margin-top: 8px; font-size: 12px; letter-spacing: 1px;">Platform Modern Masa Kini</p>
+        </div>
+
+        <div class="profile-details">
+            
+            <div class="bio-section">
+                <h2 class="text-gradient">Profil & Visi Pustaka</h2>
+                <p>Perpustakaan Digital merupakan sebuah platform modern yang menyediakan berbagai sumber ilmu pengetahuan dalam bentuk digital seperti e-book, artikel, jurnal, dan materi pembelajaran lainnya yang dapat diakses kapan saja dan di mana saja melalui perangkat teknologi seperti laptop maupun smartphone.</p>
+                <p><strong class="text-gradient" style="font-size: 20px; display: inline-block; margin-right: 5px;">VISI:</strong> Menjadi perpustakaan digital modern yang inovatif, menarik, dan mudah diakses untuk mendukung perkembangan ilmu pengetahuan dan teknologi bagi seluruh kalangan masyarakat.</p>
+            </div>
+
+            <div class="reason-section">
+                <h2 class="text-gradient">Tujuan & Alasan Tema</h2>
+                
+                <p><strong>TUJUAN:</strong></p>
+                <ul>
+                    <li>Meningkatkan minat baca masyarakat melalui media digital.</li>
+                    <li>Mempermudah akses informasi dan sumber pembelajaran secara online.</li>
+                    <li>Mendukung proses pendidikan berbasis teknologi modern.</li>
+                    <li>Menyediakan berbagai koleksi buku digital yang menarik and bermanfaat.</li>
+                    <li>Membantu pelajar dan mahasiswa memperoleh referensi belajar dengan mudah.</li>
+                    <li>Mengikuti perkembangan era digital dalam dunia pendidikan dan literasi.</li>
+                </ul>
+                
+                <p style="margin-top: 25px; text-align: justify;">
+                    <strong>⚡ ALASAN MEMILIH TEMA:</strong><br>
+                    Tema perpustakaan digital dipilih karena perkembangan teknologi saat ini sangat pesat dan mempermudah masyarakat dalam memperoleh informasi secara cepat, praktis, dan efisien. Dengan adanya perpustakaan digital, minat baca serta proses pembelajaran dapat meningkat tanpa harus terbatas oleh ruang dan waktu. Teknologi saat ini memiliki peran penting dalam dunia pendidikan dan penyebaran informasi. Perpustakaan digital menjadi solusi modern untuk memudahkan masyarakat mendapatkan ilmu pengetahuan tanpa harus datang langsung ke perpustakaan fisik. Selain itu, penggunaan sistem digital dinilai lebih praktis, cepat, hemat waktu, dan sesuai dengan perkembangan zaman.
+                </p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<footer>
+    <p style="font-weight: bold; color: #fff;">© 2026 Perpustakaan Digital Modern</p>
+    <p style="margin-top:15px; color:#ff9900;; font-size: 15px; letter-spacing: 1px;">
+        Muhammad Orlando Rizal | 24130002 | Teknik Informatika
+    </p>
+</footer>
+
+</body>
+</html>

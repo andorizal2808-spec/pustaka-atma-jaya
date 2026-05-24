@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Perpustakaan Digital - Artikel</title>
+<style>
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Times New Roman', Times, serif; scroll-behavior: smooth; }
+    body { background: #1a0b0b; color: white; }
+    .text-gradient { background: linear-gradient(45deg, #ff3300, #ff9900); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+    
+    /* HEADER NAVIGATION */
+    header {
+        width: 100%; display: flex; justify-content: space-between; align-items: center;
+        padding: 20px 8%; background: rgba(26, 11, 11, 0.9); position: fixed; top: 0; z-index: 1000;
+        box-shadow: 0 0 20px rgba(255, 51, 0, 0.3);
+    }
+    .logo { font-size: 30px; font-weight: bold; }
+    nav a { color: white; text-decoration: none; margin-left: 25px; transition: 0.3s; font-weight: bold; text-transform: uppercase; font-size: 14px; }
+    nav a:hover { color: #ff6600; }
+    
+    /* CONTAINER UTAMA */
+    .container { padding: 140px 15% 60px; }
+    
+    /* NAVIGASI ATAS (TOMBOL KEMBALI & SELANJUTNYA) */
+    .top-navigation {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 30px;
+    }
+    .btn-nav {
+        display: inline-block; padding: 10px 20px;
+        background: linear-gradient(45deg, #ff3300, #ff9900); color: white;
+        text-decoration: none; border-radius: 20px; font-weight: bold; transition: 0.3s;
+        box-shadow: 0 0 15px rgba(255,102,0,0.3);
+    }
+    .btn-nav:hover { transform: scale(1.05); box-shadow: 0 0 15px rgba(255,102,0,0.5); }
+    
+    /* STYLE KARTU ARTIKEL */
+    article { background: #2a1111; padding: 40px; border-radius: 25px; margin-bottom: 50px; box-shadow: 0 0 20px rgba(255, 51, 0, 0.1); }
+    
+    article .image-wrapper {
+        text-align: center;
+        margin: 25px 0;
+    }
+    article img { 
+        width: 50%; 
+        height: 210px; 
+        object-fit: cover; 
+        border-radius: 15px; 
+        box-shadow: 0 0 15px rgba(255, 51, 0, 0.2);
+    }
+    
+    .meta { color: #ffcc00; font-size: 14px; margin-bottom: 10px; }
+    article h2 { font-size: 34px; margin-bottom: 15px; line-height: 1.3; }
+    article p { line-height: 1.9; color: #ddd; margin-bottom: 20px; text-align: justify; font-size: 16px; }
+    
+    .highlight-quote {
+        border-left: 4px solid #ff5500;
+        padding-left: 20px;
+        margin: 25px 0;
+        font-style: italic;
+        color: #ffcc00;
+        font-size: 18px;
+        line-height: 1.6;
+    }
+
+    article ul { margin-left: 25px; margin-bottom: 20px; color: #ddd; line-height: 1.8; }
+    article ul li { margin-bottom: 8px; }
+    
+    footer { background: #110505; text-align: center; padding: 30px; border-top: 2px solid #ff3300; margin-top: 40px; }
+</style>
+</head>
+<body>
+
+<header>
+    <div class="logo text-gradient">📖 Pustaka Atma Jaya</div>
+    <nav>
+        <a href="index.html">Beranda</a>
+        <a href="artikel.html">Artikel</a>
+        <a href="profil.html">Profil</a>
+        <a href="galeri.html">Galeri</a>
+        <a href="kontak.html">Kontak</a>
+    </nav>
+</header>
+
+<div class="container">
+    <div class="top-navigation">
+        <a href="index.html" class="btn-nav">⬅ Kembali ke Beranda</a>
+        <a href="profil.html" class="btn-nav">Halaman Selanjutnya ➡</a>
+    </div>
+
+    <main>
+        <article>
+            <h2 class="text-gradient">Menjelajahi Dunia Tanpa Batas Melalui Perpustakaan Digital</h2>
+            
+            <div class="image-wrapper">
+                <img src="file:///D:/PW2_BLOG_HTML_24130002_MUHAMMAD_ORLANDO_RIZAL/images/gambar%20artikel%201.jpg" alt="Perpustakaan Digital Ilmu Pengetahuan">
+            </div>
+            
+            <p>Buku adalah jendela dunia, namun perpustakaan digital adalah kunci emas yang membuka gerbang menuju seluruh semesta pengetahuan tanpa batas jarak dan waktu. Di era transformasi siber yang melaju pesat ini, metode membaca konvensional telah berevolusi menjadi sebuah pengalaman visual yang jauh lebih fleksibel, cepat, dan menakjubkan.</p>
+            
+            <div class="highlight-quote">
+                "Perpustakaan digital bukan sekadar tentang memindahkan tumpukan kertas ke dalam layar kaca, melainkan tentang bagaimana kita meruntuhkan sekat geografis demi mengalirkan ilmu pengetahuan secara adil ke genggaman setiap manusia."
+            </div>
+
+            <p>Bayangkan memiliki ribuan koleksi novel fiksi yang emosional, jurnal akademis, panduan bisnis, hingga komik ilustrasi kreatif yang siap diakses hanya dengan satu ketukan jari di layar ponsel atau laptop Anda. Kehadiran platform literasi digital menyulap ruang sunyi perpustakaan fisik menjadi sebuah ruang diskusi virtual interaktif yang dinamis dan hidup sepanjang hari.</p>
+            
+            <p><strong>Mengapa Perpustakaan Digital Adalah Masa Depan Kita?</strong></p>
+            <ul>
+                <li><strong>Aksesibilitas Tanpa Batas:</strong> Anda tidak perlu lagi mengantre atau datang secara fisik sebelum jam operasional tutup. Informasi siap melayani Anda 24 jam non-stop.</li>
+                <li><strong>Pencarian Instan & Cerdas:</strong> Cukup mengetik kata kunci, sistem teknologi akan menyajikan data referensi riset spesifik secara presisi dalam hitungan detik.</li>
+                <li><strong>Ramah Lingkungan (Paperless):</strong> Membaca dokumen digital secara langsung berkontribusi dalam mengurangi pemakaian kertas dan pelestarian hutan dunia.</li>
+                <li><strong>Kombinasi Multimedia yang Hidup:</strong> Artikel kini tidak lagi kaku, melainkan dapat dipadukan dengan infografis visual, skema warna sinematik, dan tata letak modern.</li>
+            </ul>
+
+            <p>Melalui platform Pustaka Atma Jaya ini, mari jadikan gadget yang kita miliki sebagai senjata utama untuk meng-upgrade kapasitas diri. Masa depan literasi berada di tangan generasi yang adaptif terhadap teknologi. Jangan biarkan rasa ingin tahu Anda terhenti, mari jelajahi arsip gambar, ruang edukasi, dan koleksi artikel inspiratif kami sekarang juga!</p>
+        </article>
+
+        <article>
+            <h2 class="text-gradient">Tantangan Keamanan Data dalam Platform Literasi Digital</h2>
+            
+            <div class="image-wrapper">
+                <img src="file:///D:/PW2_BLOG_HTML_24130002_MUHAMMAD_ORLANDO_RIZAL/images/gambar%20artikel%202.jpg" alt="Keamanan Data Digital">
+            </div>
+            
+            <p>Seiring dengan pesatnya migrasi pembaca menuju platform perpustakaan digital, muncul tantangan baru yang tidak kalah krusial untuk dibahas: yaitu keamanan data dan hak cipta. Mengelola ribuan dokumen digital tentu membutuhkan sistem keamanan siber yang tangguh agar karya para penulis tetap terlindungi dari pembajakan digital.</p>
+            
+            <div class="highlight-quote">
+                "Melindungi integritas data sebuah buku digital sama nilainya dengan menjaga keaslian manuskrip bersejarah di dunia nyata dari tangan-tangan yang tidak bertanggung jawab."
+            </div>
+
+            <p>Bagi penyedia layanan perpustakaan digital, ancaman seperti penggandaan ilegal (cyber-piracy) dan kebocoran data pengguna merupakan risiko nyata. Oleh karena itu, penerapan teknologi enkripsi dan manajemen hak digital (DRM) menjadi pilar utama dalam membangun ekosistem membaca daring yang aman dan terpercaya.</p>
+            
+            <p><strong>Langkah Strategis Menjaga Keamanan Perpustakaan Digital:</strong></p>
+            <ul>
+                <li><strong>Sistem Enkripsi DRM (Digital Rights Management):</strong> Membatasi akses pengunduhan ilegal agar buku tidak dapat disebarluaskan tanpa izin resmi.</li>
+                <li><strong>Autentikasi Pengguna yang Ketat:</strong> Mencegah penyalahgunaan akun perpustakaan dari pihak luar yang berniat buruk.</li>
+                <li><strong>Pembaruan Server Berkala:</strong> Menutup celah keamanan (vulnerability) pada sistem database pustaka secara konsisten.</li>
+            </ul>
+        </article>
+
+        <article>
+            <h2 class="text-gradient">Membangun Budaya Literasi Generasi Z Melalui Buku Digital</h2>
+            
+            <div class="image-wrapper">
+                <img src="file:///D:/PW2_BLOG_HTML_24130002_MUHAMMAD_ORLANDO_RIZAL/images/gambar%20artikel%203.jpg" alt="Generasi Z Membaca Gadget">
+            </div>
+            
+            <p>Ada anggapan bahwa Generasi Z mulai meninggalkan dunia literasi akibat maraknya konten video pendek. Namun, anggapan tersebut keliru. Pola konsumsi informasi mereka hanya berubah bentuk; dari lembaran fisik beralih ke layar gawai melalui platform perpustakaan digital interaktif.</p>
+            
+            <div class="highlight-quote">
+                "Meningkatkan minat baca generasi muda bukan dengan cara memaksa mereka kembali ke masa lalu, melainkan dengan membawa buku ke dunia tempat mereka tinggal sekarang: dunia digital."
+            </div>
+
+            <p>Perpustakaan digital yang mengusung fitur *gamifikasi* (seperti sistem poin pembaca mingguan) serta forum diskusi terbuka terbukti ampuh menarik minat Generasi Z. Format e-book yang dinamis memberikan kebebasan bagi mereka untuk mengonsumsi ilmu pengetahuan kapan saja dan di mana saja di sela-sela kesibukan aktivitas harian mereka.</p>
+            
+            <p><strong>Strategi Menarik Minat Baca Generasi Muda:</strong></p>
+            <ul>
+                <li><strong>Fitur Social Reading:</strong> Fasilitas bagi pembaca untuk saling membagikan kutipan favorit langsung ke media sosial mereka.</li>
+                <li><strong>Tampilan Dark Mode & Responsif:</strong> Memastikan kenyamanan mata saat membaca di layar gawai dalam durasi yang lama.</li>
+                <li><strong>Koleksi Audio Book:</strong> Memberikan opsi bagi mereka yang memiliki tipe belajar auditori untuk mendengarkan isi buku sambil beraktivitas.</li>
+            </ul>
+        </article>
+    </main>
+</div>
+
+<footer>
+    <p>© 2026 Perpustakaan Digital Modern</p>
+    <p style="margin-top:10px; color: #ff9900;">
+        Nama: Muhammad Orlando Rizal | NIM: [Isi NIM Kamu] | Kelas: [Isi Kelas Kamu]
+    </p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Perpustakaan Digital - Galeri Arsip</title>
+<style>
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Times New Roman', Times, serif; }
+    body { background: #1a0b0b; color: white; }
+    .text-gradient { background: linear-gradient(45deg, #ff3300, #ff9900); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+    
+    /* HEADER NAVIGATION */
+    header {
+        width: 100%; display: flex; justify-content: space-between; align-items: center;
+        padding: 20px 8%; background: rgba(26, 11, 11, 0.9); position: fixed; top: 0; z-index: 1000;
+        box-shadow: 0 0 20px rgba(255, 51, 0, 0.3);
+    }
+    .logo { font-size: 30px; font-weight: bold; }
+    nav a { color: white; text-decoration: none; margin-left: 25px; transition: 0.3s; font-weight: bold; text-transform: uppercase; font-size: 14px; }
+    nav a:hover { color: #ff6600; }
+    
+    /* GALLERY SECTION */
+    .gallery-section { padding: 140px 8% 60px; text-align: left; }
+    
+    /* NAVIGASI ATAS (TOMBOL KEMBALI & SELANJUTNYA) */
+    .top-navigation {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 30px;
+    }
+    .btn-nav {
+        display: inline-block; padding: 10px 20px;
+        background: linear-gradient(45deg, #ff3300, #ff9900); color: white;
+        text-decoration: none; border-radius: 20px; font-weight: bold; transition: 0.3s;
+        box-shadow: 0 0 15px rgba(255,102,0,0.3);
+    }
+    .btn-nav:hover { transform: scale(1.05); box-shadow: 0 0 15px rgba(255,102,0,0.5); }
+    
+    .gallery-title-wrapper { text-align: center; margin-bottom: 20px; }
+
+    /* GRID LAYOUT UNTUK GAMBAR */
+    .gallery-grid { 
+        display: grid; 
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); 
+        gap: 30px; 
+        margin-top: 30px; 
+    }
+    
+    figure { 
+        background: #2a1111; 
+        border-radius: 20px; 
+        overflow: hidden; 
+        box-shadow: 0 0 15px rgba(255, 51, 0, 0.1); 
+        transition: 0.4s; 
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+    }
+    figure:hover { transform: scale(1.03); box-shadow: 0 0 25px rgba(255, 102, 0, 0.4); }
+    figure img { width: 100%; height: 240px; object-fit: cover; }
+    
+    figcaption { padding: 20px; font-size: 16px; color: #ddd; line-height: 1.6; text-align: left; flex-grow: 1; }
+    figcaption strong { display: block; margin-bottom: 5px; color: #ffcc00; font-size: 18px; }
+    
+    .btn-read {
+        display: block;
+        margin: 0 20px 20px;
+        padding: 10px 15px;
+        background: linear-gradient(45deg, #ff3300, #ff9900);
+        color: white;
+        text-decoration: none;
+        border-radius: 10px;
+        font-weight: bold;
+        font-size: 14px;
+        transition: 0.3s;
+        text-align: center;
+    }
+    .btn-read:hover { transform: scale(1.05); box-shadow: 0 0 15px rgba(255, 102, 0, 0.5); }
+    
+    /* FOOTER */
+    footer { background: #110505; text-align: center; padding: 30px; border-top: 2px solid #ff3300; margin-top: 50px; }
+</style>
+</head>
+<body>
+
+<header>
+    <div class="logo text-gradient">📚 Pustaka Atma Jaya</div>
+    <nav>
+        <a href="index.html">Beranda</a>
+        <a href="artikel.html">Artikel</a>
+        <a href="profil.html">Profil</a>
+        <a href="galeri.html">Galeri</a>
+        <a href="kontak.html">Kontak</a>
+    </nav>
+</header>
+
+<section class="gallery-section">
+    <div class="top-navigation">
+        <a href="index.html" class="btn-nav">⬅ Kembali ke Beranda</a>
+        <a href="kontak.html" class="btn-nav">Halaman Selanjutnya ➡</a>
+    </div>
+
+    <div class="gallery-title-wrapper">
+        <h1 class="text-gradient">Arsip Gambar & Koleksi Buku</h1>
+        <p style="color: #aaa; font-style: italic;">Eksplorasi berbagai kategori literasi digital unggulan di Pustaka Atma Jaya.</p>
+    </div>
+    
+    <div class="gallery-grid">
+        <figure>
+            <img src="https://tse2.mm.bing.net/th/id/OIP.U19WiFh4R_fcZWmPXjOfvQHaFa?pid=Api&P=0&h=180" alt="Koleksi Novel">
+            <figcaption>
+                <strong>Koleksi Novel & Fiksi</strong>
+                Arsip karya sastra, novel sinematik drama, petualangan, dan fiksi romantis yang penuh emosi.
+            </figcaption>
+            <a href="https://www.goodnovel.com/id" target="_blank" class="btn-read">Baca Tentang Novel</a>
+        </figure>
+
+        <figure>
+            <img src="https://asset.kompas.com/crops/MDKtGB-Qbs2L0FBC7bOlWcb5VeY=/65x65:865x599/1200x800/data/photo/2017/06/28/1265845835.jpg" alt="Buku Pendidikan">
+            <figcaption>
+                <strong>Buku Pendidikan & Jurnal</strong>
+                Referensi akademis, metodologi riset siber, sains, dan buku teks penunjang perkuliahan mahasiswa Informatika.
+            </figcaption>
+            <a href="https://buku.kemendikdasmen.go.id/" target="_blank" class="btn-read">Baca Tentang Pendidikan</a>
+        </figure>
+
+        <figure>
+            <img src="file:///D:/PW2_BLOG_HTML_24130002_MUHAMMAD_ORLANDO_RIZAL/images/strategi%20bisnis%20dan%20finansial.jpg" alt="Panduan Bisnis">
+            <figcaption>
+                <strong>Strategi Bisnis & Finansial</strong>
+                Kumpulan literatur manajemen industri kreatif, perkembangan startup teknologi, dan analisis pasar modern.
+            </figcaption>
+            <a href="https://repository.penerbitwidina.com/media/publications/563030-strategi-bisnis-di-era-digital-5a0bc486.pdf" target="_blank" class="btn-read">Baca Tentang Bisnis</a>
+        </figure>
+
+        <figure>
+            <img src="file:///D:/PW2_BLOG_HTML_24130002_MUHAMMAD_ORLANDO_RIZAL/images/desain%20grafis.jpg" alt="Seni Desain Kreatif">
+            <figcaption>
+                <strong>Desain Grafis </strong>
+                Panduan eksplorasi warna pastel, perancangan storyboard film pendek, serta teknik pencahayaan sinematik.
+            </figcaption>
+            <a href="https://repositori.kemendikdasmen.go.id/26631/1/PengantarDesainGrafis.pdf" target="_blank" class="btn-read">Baca Tentang Desain</a>
+        </figure>
+
+        <figure>
+            <img src="https://images.tokopedia.net/img/cache/500-square/VqbcmM/2022/4/19/d077a20f-816f-459a-aa9e-9b46edbad62e.jpg" alt="Komik Gambar">
+            <figcaption>
+                <strong>Komik & Ilustrasi Visual</strong>
+                Arsip karya visual kreatif, seni gambar tangan, ilustrasi panel komik, dan perancangan aset karakter digital.
+            </figcaption>
+            <a href="artikel.html" class="btn-read">Baca Tentang Komik</a>
+        </figure>
+
+        <figure>
+            <img src="https://naimkhan.com/wp-content/uploads/2024/09/skill.jpg" alt="Buku Motivasi">
+            <figcaption>
+                <strong>Motivasi & Pengembangan Diri</strong>
+                Buku inspiratif untuk membangun mentalitas produktif, manajemen waktu, dan kepemimpinan di era digital.
+            </figcaption>
+            <a href="artikel.html" class="btn-read">Baca Tentang Motivasi</a>
+        </figure>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Perpustakaan Digital Modern</p>
+    <p style="margin-top:10px; color: #ff9900;">
+        Nama: Muhammad Orlando Rizal | NIM: [Isi NIM Kamu] | Kelas: [Isi Kelas Kamu]
+    </p>
+</footer>
+
+</body>
+</html>
